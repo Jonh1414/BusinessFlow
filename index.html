@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>BusinessFlow — Plataforma Inteligente de Gestão Empresarial</title>
+  <meta name="description" content="BusinessFlow: tudo-em-um para gestão financeira, marketing, automação, RH e segurança. Economize tempo, reduza custos e cresça com IA." />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#f7fafc;--card:#ffffff;--accent:#0ea5a3;--accent-2:#0b81f5;--muted:#6b7280;--dark:#0f1724}
+    *{box-sizing:border-box}
+    body{font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,'Helvetica Neue',Arial; margin:0;background:var(--bg);color:var(--dark);-webkit-font-smoothing:antialiased}
+    .container{max-width:1100px;margin:40px auto;padding:24px}
+    header{display:flex;align-items:center;justify-content:space-between;padding:12px 0}
+    .logo{display:flex;align-items:center;gap:12px}
+    .logo img{height:44px}
+    nav a{margin-left:18px;color:var(--muted);text-decoration:none;font-weight:600}
+    .hero{display:flex;gap:32px;align-items:center;padding:28px 0}
+    .hero-left{flex:1}
+    .eyebrow{display:inline-block;background:linear-gradient(90deg,var(--accent),var(--accent-2));color:#fff;padding:6px 12px;border-radius:999px;font-weight:700;font-size:13px}
+    h1{font-size:40px;margin:18px 0 8px;line-height:1.05}
+    p.lead{color:var(--muted);font-size:18px;margin-bottom:18px}
+    .cta{display:flex;gap:12px}
+    .btn{background:var(--accent-2);color:#fff;padding:12px 18px;border-radius:10px;border:0;font-weight:700;cursor:pointer}
+    .btn.secondary{background:transparent;color:var(--dark);border:2px solid rgba(15,23,36,0.06)}
+    .hero-right{flex:1;display:flex;justify-content:center}
+    .mock{width:100%;max-width:520px;background:linear-gradient(180deg,#ffffff, #f1f5f9);border-radius:16px;padding:18px;box-shadow:0 8px 30px rgba(12,18,30,0.06)}
+    .features{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:28px}
+    .card{background:var(--card);padding:18px;border-radius:12px;box-shadow:0 6px 20px rgba(12,18,30,0.04)}
+    .card h3{margin:0 0 8px}
+    .pricing{margin-top:36px;padding:22px;border-radius:12px;background:linear-gradient(180deg,#ffffff,#f8fafc);display:flex;gap:18px}
+    .price-card{flex:1;padding:18px;border-radius:12px;background:var(--card);box-shadow:0 8px 30px rgba(12,18,30,0.04);text-align:center}
+    .price{font-size:28px;font-weight:800;margin:12px 0}
+    .testimonials{margin-top:28px;display:flex;gap:12px}
+    .testimonial{flex:1;padding:18px;border-radius:12px;background:var(--card);box-shadow:0 6px 20px rgba(12,18,30,0.04)}
+    footer{margin-top:40px;padding-top:18px;border-top:1px solid rgba(15,23,36,0.06);display:flex;justify-content:space-between;align-items:center}
+    @media (max-width:900px){.hero{flex-direction:column}.features{grid-template-columns:repeat(1,1fr)}.pricing{flex-direction:column}.testimonials{flex-direction:column}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo">
+        <img src="/assets/logo-businessflow.png" alt="BusinessFlow logo" />
+        <div>
+          <strong>BusinessFlow</strong>
+          <div style="font-size:12px;color:var(--muted)">Plataforma Inteligente de Gestão</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#features">Funcionalidades</a>
+        <a href="#pricing">Preços</a>
+        <a href="#about">Sobre</a>
+        <a href="#contact">Contato</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div class="hero-left">
+        <span class="eyebrow">Lançamento • Teste grátis 14 dias</span>
+        <h1>Gestão empresarial descomplicada com IA</h1>
+        <p class="lead">Controle financeiro, marketing, automações, RH e segurança em uma única plataforma. Economize tempo, reduza custos e tome decisões mais inteligentes com dados e IA.</p>
+
+        <div class="cta">
+          <button class="btn">Testar grátis 14 dias</button>
+          <button class="btn secondary">Solicitar demo</button>
+        </div>
+
+        <div style="margin-top:18px;color:var(--muted);font-size:14px">Sem cartão de crédito obrigatório. Migração fácil de dados e suporte dedicado no onboarding.</div>
+      </div>
+
+      <div class="hero-right">
+        <div class="mock">
+          <img src="/assets/mock-dashboard.png" alt="Mockup do BusinessFlow" style="width:100%;border-radius:8px;display:block">
+        </div>
+      </div>
+    </section>
+
+    <section id="features" style="margin-top:28px">
+      <h2 style="margin:0 0 12px">O que o BusinessFlow faz por você</h2>
+      <div class="features">
+        <div class="card">
+          <h3>FinanceFlow</h3>
+          <p style="color:var(--muted);margin:0">Controle de caixa em tempo real, previsões com IA, integração bancária e alertas de risco.</p>
+        </div>
+        <div class="card">
+          <h3>MarketFlow</h3>
+          <p style="color:var(--muted);margin:0">Campanhas automáticas, geração de conteúdo e funil de vendas integrado ao CRM.</p>
+        </div>
+        <div class="card">
+          <h3>WorkFlow AI</h3>
+          <p style="color:var(--muted);margin:0">Automação de processos, aprovações, e gestão de tarefas com painéis de produtividade.</p>
+        </div>
+        <div class="card">
+          <h3>PeopleFlow</h3>
+          <p style="color:var(--muted);margin:0">Avaliação de desempenho, controle de ponto digital e gamificação de metas.</p>
+        </div>
+        <div class="card">
+          <h3>ProtectFlow</h3>
+          <p style="color:var(--muted);margin:0">Backups automáticos, monitoramento de acessos e antifraude com IA.</p>
+        </div>
+        <div class="card">
+          <h3>Assistente IA</h3>
+          <p style="color:var(--muted);margin:0">Assistente 24/7 que gera relatórios, sugere cortes de custo e cria campanhas automaticamente.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="pricing" style="margin-top:36px">
+      <h2 style="margin:0 0 12px">Planos simples e escaláveis</h2>
+      <div class="pricing">
+        <div class="price-card">
+          <h3>Essencial</h3>
+          <div class="price">R$ 39/mês</div>
+          <p style="color:var(--muted)">FinanceFlow completo • MarketFlow básico • 1 usuário</p>
+          <div style="margin-top:12px"><button class="btn">Começar</button></div>
+        </div>
+        <div class="price-card">
+          <h3>Profissional</h3>
+          <div class="price">R$ 99/mês</div>
+          <p style="color:var(--muted)">Todos os módulos básicos • MarketFlow avançado • 5 usuários</p>
+          <div style="margin-top:12px"><button class="btn">Testar grátis</button></div>
+        </div>
+        <div class="price-card">
+          <h3>Empresarial</h3>
+          <div class="price">R$ 249/mês</div>
+          <p style="color:var(--muted)">IA avançada • RH completo • Integrações e suporte dedicado</p>
+          <div style="margin-top:12px"><button class="btn">Solicitar demo</button></div>
+        </div>
+      </div>
+    </section>
+
+    <section style="margin-top:28px">
+      <h2 style="margin:0 0 12px">Depoimentos</h2>
+      <div class="testimonials">
+        <div class="testimonial">
+          <strong>Mariana Silva — Proprietária (E-commerce)</strong>
+          <p style="color:var(--muted);margin-top:8px">"Reduzimos 30% dos custos operacionais em 3 meses — o FinanceFlow mudou nossa visão sobre caixa."</p>
+        </div>
+        <div class="testimonial">
+          <strong>Lucas Pereira — Gerente de TI (Média empresa)</strong>
+          <p style="color:var(--muted);margin-top:8px">"As automações do WorkFlow AI aceleraram nossos processos internos e aumentaram a entrega de projetos."</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" style="margin-top:28px;padding:18px;background:transparent;border-radius:10px">
+      <h2 style="margin:0 0 12px">Por que escolher BusinessFlow?</h2>
+      <p style="color:var(--muted);margin:0">Porque é uma plataforma feita para crescer com sua empresa: simples para pequenos negócios e poderosa para times maiores. IA integrada, segurança avançada e suporte humano no onboarding.</p>
+    </section>
+
+    <section id="contact" style="margin-top:28px;padding:18px;background:var(--card);border-radius:12px;display:flex;gap:18px;align-items:center">
+      <div style="flex:1">
+        <h3 style="margin:0 0 8px">Pronto para transformar sua gestão?</h3>
+        <p style="color:var(--muted);margin:0">Teste grátis por 14 dias ou solicite uma demo personalizada com um especialista.</p>
+      </div>
+      <div style="display:flex;gap:10px;">
+        <button class="btn">Testar grátis</button>
+        <button class="btn secondary">Solicitar demo</button>
+      </div>
+    </section>
+
+    <footer>
+      <div>
+        <strong>BusinessFlow</strong> • Plataforma Inteligente de Gestão
+      </div>
+      <div style="color:var(--muted)">© 2025 BusinessFlow — Todos os direitos reservados</div>
+    </footer>
+  </div>
+</body>
+</html>
